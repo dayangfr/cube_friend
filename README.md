@@ -85,7 +85,7 @@
 1. Установите [VS Code](https://visualstudio.com) и расширение **PlatformIO IDE**.
 2. Склонируйте проект на ПК:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/dayangfr/cube_friend.git
    cd cube_friend
    ```
 3. Откройте директорию в VS Code. Менеджер зависимостей PlatformIO автоматически скачает библиотеку `olikraus/U8g2`.
